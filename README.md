@@ -1,6 +1,9 @@
 # Automated Competitive Pricing Intelligence Pipeline
 An end-to-end data pipeline architecture that automates the daily extraction, data transformation, storage, and visualization of market competitor pricing dynamics.
 
+### Dashboard Preview
+![Dashboard Preview](Competitor%20Retail%20Pricing%20Intelligence%20Dashboard.png)
+
 ## Live Interactive Dashboard
 (https://public.tableau.com/app/profile/kaitlin.marakoff/viz/CompetitorRetailPricingIntelligenceDashboard/Dashboard1)
 
